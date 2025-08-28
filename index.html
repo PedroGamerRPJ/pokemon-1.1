@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Cards Store</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header>
+        <div class="header-content">
+            <h1 class="main-title">
+                <span class="title-glow">POKÉMON</span>
+                <span class="title-cards">CARDS STORE</span>
+            </h1>
+            <div class="header-decoration"></div>
+        </div>
+    </header>
+
+    <main>
+        <div class="store-container">
+            <div class="store-header">
+                <h2>Coleção Premium</h2>
+                <p>Cartas raras e exclusivas para verdadeiros mestres</p>
+            </div>
+            
+            <div class="cards-grid">
+                <div class="card-item" data-pokemon="Bulbasaur">
+                    <div class="card-container">
+                        <img src="https://repositorio.sbrauble.com/arquivos/in/pokemon_bkp/cd/411/314s_001.jpg" alt="Bulbasaur Card">
+                        <div class="card-overlay">
+                            <div class="card-info">
+                                <h3>Bulbasaur</h3>
+                                <span class="rarity">Comum</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-buy" onclick="comprarCarta('Bulbasaur')">
+                            <span>💳</span>
+                            COMPRAR
+                        </button>
+                        <button class="btn-steal" onclick="roubarCarta('Bulbasaur')">
+                            <span>🎯</span>
+                            ROUBAR
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card-item" data-pokemon="Wartortle">
+                    <div class="card-container">
+                        <img src="https://img.mypcards.com/img/2/986/pokemon_bus_018_147/pokemon_bus_018_147_en.jpg" alt="Wartortle Card">
+                        <div class="card-overlay">
+                            <div class="card-info">
+                                <h3>Wartortle</h3>
+                                <span class="rarity">Incomum</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-buy" onclick="comprarCarta('Wartortle')">
+                            <span>💳</span>
+                            COMPRAR
+                        </button>
+                        <button class="btn-steal" onclick="roubarCarta('Wartortle')">
+                            <span>🎯</span>
+                            ROUBAR
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card-item" data-pokemon="Charmander">
+                    <div class="card-container">
+                        <img src="https://i.pinimg.com/474x/6a/8e/e7/6a8ee7ff32b62f0990e6c611a4573c8b.jpg" alt="Charmander Card">
+                        <div class="card-overlay">
+                            <div class="card-info">
+                                <h3>Charmander</h3>
+                                <span class="rarity">Comum</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-buy" onclick="comprarCarta('Charmander')">
+                            <span>💳</span>
+                            COMPRAR
+                        </button>
+                        <button class="btn-steal" onclick="roubarCarta('Charmander')">
+                            <span>🎯</span>
+                            ROUBAR
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card-item" data-pokemon="Pikachu">
+                    <div class="card-container">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGOAaSe5N-B9_TUJByKQzeW5w4mC3JXR7Z8x1mL97kcWK1cvS5MMLLA5yO8FCANQeTajCLUEgQgCcZSekkB1k3Ktlq8FsHR9Tpb5_jpHlgZODDunlW_JbxmvK6CJRvevaScEkwL0kSPLNJbELHqWNwCSriYKYikWJNIy3cfaWpGvJM-g5AaW2CLl4JpA/s342/SWSH1_PT-BR_212.png" alt="Pikachu Card">
+                        <div class="card-overlay">
+                            <div class="card-info">
+                                <h3>Pikachu</h3>
+                                <span class="rarity">Raro</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-buy" onclick="comprarCarta('Pikachu')">
+                            <span>💳</span>
+                            COMPRAR
+                        </button>
+                        <button class="btn-steal" onclick="roubarCarta('Pikachu')">
+                            <span>🎯</span>
+                            ROUBAR
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card-item" data-pokemon="Charizard">
+                    <div class="card-container">
+                        <img src="https://s2-ge.glbimg.com/mekzcuRV4nQEylzvz5UIajEmB-I=/0x0:620x1042/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/a/0/0mlihDQea5EPgSnz0lbQ/1-charizard-shadowless.png" alt="Charizard Card">
+                        <div class="card-overlay">
+                            <div class="card-info">
+                                <h3>Charizard</h3>
+                                <span class="rarity">Ultra Raro</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-buy" onclick="comprarCarta('Charizard')">
+                            <span>💳</span>
+                            COMPRAR
+                        </button>
+                        <button class="btn-steal" onclick="roubarCarta('Charizard')">
+                            <span>🎯</span>
+                            ROUBAR
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card-item" data-pokemon="Blastoise">
+                    <div class="card-container">
+                        <img src="https://www.geekinout.pt/storage/images/a07d271d-83ae-4683-b183-ad674a9f16f3.webp" alt="Blastoise Card">
+                        <div class="card-overlay">
+                            <div class="card-info">
+                                <h3>Blastoise</h3>
+                                <span class="rarity">Raro</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-buy" onclick="comprarCarta('Blastoise')">
+                            <span>💳</span>
+                            COMPRAR
+                        </button>
+                        <button class="btn-steal" onclick="roubarCarta('Blastoise')">
+                            <span>🎯</span>
+                            ROUBAR
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card-item" data-pokemon="Cubone">
+                    <div class="card-container">
+                        <img src="https://pocket.pokemongohub.net/tcg-pocket/cards/a1/webp/cPK_10_001510_00_KARAKARA_C_M_M_en_US.webp" alt="Cubone Card">
+                        <div class="card-overlay">
+                            <div class="card-info">
+                                <h3>Cubone</h3>
+                                <span class="rarity">Comum</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-buy" onclick="comprarCarta('Cubone')">
+                            <span>💳</span>
+                            COMPRAR
+                        </button>
+                        <button class="btn-steal" onclick="roubarCarta('Cubone')">
+                            <span>🎯</span>
+                            ROUBAR
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card-item" data-pokemon="Mewtwo">
+                    <div class="card-container">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToPj_Rq8fyWwZ1b_8AvlLg6Ol0r28w3o67Jw&s" alt="Mewtwo Card">
+                        <div class="card-overlay">
+                            <div class="card-info">
+                                <h3>Mewtwo</h3>
+                                <span class="rarity">Lendário</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-buy" onclick="comprarCarta('Mewtwo')">
+                            <span>💳</span>
+                            COMPRAR
+                        </button>
+                        <button class="btn-steal" onclick="roubarCarta('Mewtwo')">
+                            <span>🎯</span>
+                            ROUBAR
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card-item" data-pokemon="Mew">
+                    <div class="card-container">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLJqW3TI1RQdvr40RujFJ1WWG07SrOw74JtA&s" alt="Mew Card">
+                        <div class="card-overlay">
+                            <div class="card-info">
+                                <h3>Mew</h3>
+                                <span class="rarity">Mítico</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-buy" onclick="comprarCarta('Mew')">
+                            <span>💳</span>
+                            COMPRAR
+                        </button>
+                        <button class="btn-steal" onclick="roubarCarta('Mew')">
+                            <span>🎯</span>
+                            ROUBAR
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="contact-info">
+                <h3>Contato para Compras</h3>
+                <p>📞 (15) 99999-1996</p>
+            </div>
+            <div class="footer-decoration"></div>
+        </div>
+    </footer>
+
+    <!-- Modal de Sucesso -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="success-animation">
+                <div class="pokeball-success"></div>
+                <h2>Compra Realizada com Sucesso!</h2>
+                <p id="successMessage"></p>
+                <button onclick="fecharModal()" class="btn-close">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function comprarCarta(pokemon) {
+            const modal = document.getElementById('successModal');
+            const message = document.getElementById('successMessage');
+            message.textContent = `Parabéns! Você adquiriu a carta do ${pokemon}!`;
+            modal.style.display = 'flex';
+            
+            // Adicionar animação de sucesso
+            setTimeout(() => {
+                modal.querySelector('.modal-content').style.transform = 'scale(1)';
+            }, 100);
+        }
+
+        function roubarCarta(pokemon) {
+            // Salvar o Pokémon escolhido no localStorage
+            localStorage.setItem('pokemonEscolhido', pokemon);
+            // Redirecionar para o jogo
+            window.location.href = 'jogo.html';
+        }
+
+        function fecharModal() {
+            const modal = document.getElementById('successModal');
+            modal.style.display = 'none';
+        }
+
+        // Fechar modal clicando fora dele
+        window.onclick = function(event) {
+            const modal = document.getElementById('successModal');
+            if (event.target === modal) {
+                fecharModal();
+            }
+        }
+
+        // Animações de entrada
+        window.addEventListener('load', () => {
+            const cards = document.querySelectorAll('.card-item');
+            cards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        });
+    </script>
+</body>
+</html>
+

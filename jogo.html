@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Capture Game</title>
+    <link rel="stylesheet" href="jogo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Tela de Captura -->
+    <div id="captureScreen" class="game-screen active">
+        <div class="game-header">
+            <h1>CAPTURA POKÉMON</h1>
+            <div class="pokemon-info">
+                <span id="pokemonName">Pikachu</span>
+                <div class="health-bar">
+                    <div class="health-fill" id="pokemonHealth"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="capture-arena">
+            <div class="background-forest"></div>
+            
+            <!-- Ash (Jogador) -->
+            <div class="ash-container">
+                <div class="ash-silhouette" id="ashPlayer">
+                    <div class="ash-body"></div>
+                    <div class="ash-head"></div>
+                    <div class="ash-cap"></div>
+                    <div class="ash-arm-left"></div>
+                    <div class="ash-arm-right"></div>
+                    <div class="ash-leg-left"></div>
+                    <div class="ash-leg-right"></div>
+                </div>
+            </div>
+
+            <!-- Pikachu (Alvo) -->
+            <div class="pikachu-container">
+                <div class="pikachu-silhouette" id="pikachuTarget">
+                    <div class="pikachu-body"></div>
+                    <div class="pikachu-head"></div>
+                    <div class="pikachu-ear-left"></div>
+                    <div class="pikachu-ear-right"></div>
+                    <div class="pikachu-tail"></div>
+                    <div class="pikachu-arm-left"></div>
+                    <div class="pikachu-arm-right"></div>
+                </div>
+            </div>
+
+            <!-- Pokébola -->
+            <div class="pokeball-container" id="pokeballContainer">
+                <div class="pokeball" id="pokeball">
+                    <div class="pokeball-top"></div>
+                    <div class="pokeball-bottom"></div>
+                    <div class="pokeball-center"></div>
+                    <div class="pokeball-button"></div>
+                </div>
+            </div>
+
+            <!-- Efeitos de Captura -->
+            <div class="capture-effects" id="captureEffects"></div>
+        </div>
+
+        <div class="game-controls">
+            <button id="throwPokeball" class="action-btn">
+                <span>🎯</span>
+                LANÇAR POKÉBOLA
+            </button>
+            <div class="capture-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="captureProgress"></div>
+                </div>
+                <span id="progressText">Prepare-se para capturar!</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tela de Fuga -->
+    <div id="escapeScreen" class="game-screen">
+        <div class="game-header">
+            <h1>FUGA DA POLÍCIA</h1>
+            <div class="timer-container">
+                <span>Tempo restante: </span>
+                <span id="escapeTimer">60</span>s
+            </div>
+        </div>
+
+        <div class="escape-arena">
+            <div class="street-background"></div>
+            
+            <!-- Jogador fugindo -->
+            <div class="player-runner" id="playerRunner">
+                <div class="runner-silhouette">
+                    <div class="runner-body"></div>
+                    <div class="runner-head"></div>
+                    <div class="runner-arm-left"></div>
+                    <div class="runner-arm-right"></div>
+                    <div class="runner-leg-left"></div>
+                    <div class="runner-leg-right"></div>
+                </div>
+            </div>
+
+            <!-- Policial perseguindo -->
+            <div class="police-officer" id="policeOfficer">
+                <div class="police-silhouette">
+                    <div class="police-body"></div>
+                    <div class="police-head"></div>
+                    <div class="police-hat"></div>
+                    <div class="police-arm-left"></div>
+                    <div class="police-arm-right"></div>
+                    <div class="police-leg-left"></div>
+                    <div class="police-leg-right"></div>
+                </div>
+            </div>
+
+            <!-- Obstáculos -->
+            <div class="obstacles" id="obstacles"></div>
+        </div>
+
+        <div class="escape-controls">
+            <div class="control-instructions">
+                <p>Use as setas ← → para desviar dos obstáculos!</p>
+                <p>Não deixe o policial te pegar!</p>
+            </div>
+            <div class="distance-indicator">
+                <span>Distância do policial: </span>
+                <span id="policeDistance">100m</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tela de Vitória -->
+    <div id="victoryScreen" class="game-screen result-screen">
+        <div class="result-content">
+            <div class="victory-animation">
+                <div class="trophy">🏆</div>
+                <div class="fireworks"></div>
+            </div>
+            <h1 class="result-title victory">MISSÃO CUMPRIDA!</h1>
+            <p class="result-message">
+                Parabéns! Você capturou o <span id="capturedPokemon">Pikachu</span> 
+                e conseguiu escapar da polícia!
+            </p>
+            <div class="result-stats">
+                <div class="stat">
+                    <span class="stat-label">Pokémon Capturado:</span>
+                    <span class="stat-value" id="finalPokemon">Pikachu</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Tempo de Fuga:</span>
+                    <span class="stat-value" id="escapeTime">60s</span>
+                </div>
+            </div>
+            <button onclick="voltarInicio()" class="result-btn victory-btn">
+                VOLTAR AO INÍCIO
+            </button>
+        </div>
+    </div>
+
+    <!-- Tela de Derrota -->
+    <div id="defeatScreen" class="game-screen result-screen">
+        <div class="result-content">
+            <div class="defeat-animation">
+                <div class="police-badge">👮</div>
+                <div class="handcuffs">⛓️</div>
+            </div>
+            <h1 class="result-title defeat">VOCÊ FOI PEGO!</h1>
+            <p class="result-message">
+                A polícia te capturou! Você será redirecionado em 
+                <span id="redirectTimer">5</span> segundos...
+            </p>
+            <div class="result-stats">
+                <div class="stat">
+                    <span class="stat-label">Status:</span>
+                    <span class="stat-value">Capturado pela polícia</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Tempo sobrevivido:</span>
+                    <span class="stat-value" id="survivedTime">0s</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="jogo.js"></script>
+</body>
+</html>
+
